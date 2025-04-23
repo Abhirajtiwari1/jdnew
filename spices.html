@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JD International - Why Choose Us?</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .why-choose-us {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .main-heading {
+            text-align: center;
+            color: #14a0d2;
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+
+        .description {
+            text-align: center;
+            max-width: 1000px;
+            margin: 0 auto 50px;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        .content-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .side-content {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .center-image {
+            flex: 2;
+            min-width: 300px;
+            max-width: 500px;
+            position: relative;
+        }
+
+        .center-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .center-image .overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .overlay h2 { 
+            color: #14a0d2;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .icon-img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+        }
+
+        .section-heading {
+            color: #14a0d2;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        
+
+
+
+
+        .feature-block {
+            margin-bottom: 40px;
+        }
+
+        /* Tablet Screen */
+        @media (max-width: 1024px) {
+            .content-wrapper {
+                flex-direction: column;
+            }
+
+            .side-content {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+                width: 100%;
+            }
+
+            .feature-block {
+                margin-bottom: 0;
+            }
+
+            .center-image {
+                order: -1;
+                width: 100%;
+                max-width: 600px;
+            }
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 768px) {
+            .main-heading {
+                font-size: 2rem;
+            }
+
+            .description {
+                font-size: 1rem;
+            }
+
+            .side-content {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-block {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="why-choose-us">
+        <h1 class="main-heading">WHY CHOOSE US ?</h1>
+        
+        <p class="description">
+            JD Internationals is dedicated to providing spices that inspire and elevate, making every meal a memorable experience. From traditional favorites to unique blends, our spices are designed to meet the needs of both home cooks and professional chefs. We focus on maintaining the highest standards of quality and freshness, ensuring that every product we offer contributes to exceptional culinary creations.
+        </p>
+
+        <div class="content-wrapper">
+            <div class="side-content">
+                <div class="feature-block">
+                    <img src="1.png" alt="Farm Fresh Icon" class="icon-img">
+                    <h2 class="section-heading">Rigorous quality control</h2>
+                    
+                </div>
+
+                <div class="feature-block">
+                    <img src="2jd.png" alt="Freshly Processed Icon" class="icon-img">
+                    <h2 class="section-heading">Customizable spice solutions</h2>
+                 
+                </div>
+            </div>
+
+            <div class="center-image">
+                <img src="image.png" alt="Various colorful spices in wooden bowls">
+                <div class="overlay">
+                    <h2>WHY</h2>
+                    <h2>CHOOSE</h2>
+                    <h2>JD</h2>
+                    <h2>INTERNATIONAL ?</h2>
+                </div>
+            </div>
+
+            <div class="side-content">
+                <div class="feature-block">
+                    <img src="3jd.png" alt="Farm Fresh Icon" class="icon-img">
+                    <h2 class="section-heading">Global reach with local expertise</h2>
+                </div>
+
+                <div class="feature-block">
+                    <img src="4jd.png" alt="Freshly Processed Icon" class="icon-img">
+                    <h2 class="section-heading">Your trusted spice partner</h2>
+                  
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

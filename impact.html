@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Welcome To JD Internationals</title>
+</head> 
+<style> 
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6; 
+
+}
+
+/* Header and Navigation */ 
+.navbar {
+
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: relative;
+}
+
+.logo {
+padding: 0;
+}
+
+.logo img {
+height: 6.25rem; /* 100px */
+width: auto;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 10rem;
+margin-right: 3rem;
+}
+
+
+.nav-links a {
+color: white;
+text-decoration: none;
+font-size: 1.30rem;
+transition: color 0.3s ease; 
+color: black;
+}
+
+.nav-links a:hover {
+color: #14A0D2; 
+text-decoration: underline;
+}
+
+.hamburger {
+display: none;
+flex-direction: column;
+gap: 6px;
+cursor: pointer;
+}
+
+.hamburger span {
+width: 30px;
+height: 3px;
+background-color: white;
+transition: all 0.3s ease;
+}
+/* Header and Navigation Ends */
+.main-content {
+  background-color: rgba(233, 255, 255, 0.9);
+}
+.intro-image{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+} 
+.impact {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 1rem;
+        }
+
+        .data {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            font-weight: normal;
+            color: #14A0D2
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .foundation-name {
+            font-weight: 500;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            margin-top: 1rem;
+            border: 1px solid black;
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #14A0D2;
+            color: white;
+        } 
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .blogs-heading {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 3rem;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .blog-card {
+            border: 1px solid #e2e2e2;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .blog-content {
+            padding: 1.5rem;
+        }
+
+        .blog-title {
+            font-size: 1.25rem;
+            color: #333;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .blog-author {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .read-more {
+            color: #b8860b;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+        .read-more:hover {
+            text-decoration: underline;
+        }
+
+        .explore-more {
+            display: block;
+            width: fit-content;
+            margin: 0 auto;
+            padding: 0.75rem 2rem;
+            background: transparent;
+            border: 1px solid black;
+            color: black;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .explore-more:hover {
+            background: #14A0D2;
+            color: white;
+        } 
+        /*footer starts*/ 
+        .footer {
+  background-color: #08485E;
+  padding: 2rem 0;
+  width: 100%;
+}
+.footer-container {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 2rem;
+}
+.copyright {
+  font-size: 0.875rem;
+  color: white;
+}
+.social-icons a {
+  color: white;
+  font-size: 1.875rem;
+  margin-right: 1.25rem;
+  text-decoration: none;
+}
+.social-icons a:hover {
+  color: #14a0d2; 
+}
+.nav-links1 a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  margin-left: 1.25rem;
+}
+.nav-links1 a:hover {
+  color: #14a0d2; 
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  
+}
+.action-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 0.875rem;
+  flex: 1 1 6.25rem;
+}
+.action-button i {
+  font-size: 1.5rem;
+  margin-bottom: 0.3125rem;
+}
+.action-button:hover {
+  color: #14a0d2; 
+} 
+
+     /*footer eends*/
+     @media screen and (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+
+  .blogs-heading {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .social-icons,
+  .nav-links1 {
+    margin-top: 0.5rem;
+  }
+
+  .nav-links1 a {
+    margin: 0 0.5rem;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .nav {
+    padding: 0.5rem;
+  }
+
+  .logo img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .intro-image {
+    height: 40vh;
+  }
+
+  .social-icons a {
+    font-size: 1.25rem;
+    margin-right: 0.5rem;
+  }
+
+  .action-button i {
+    font-size: 1rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .blogs-heading {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .container {
+    padding: 0.75rem;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    gap: 0.75rem;
+  }
+}
+</style>
+<body>
+   <!--header starts-->
+   <header>
+    <nav class="navbar" >
+      <div class="logo">
+          <img src="newLogo.png" alt="Logo">
+      </div>
+      <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="know.html">About</a></li>
+          <li><a href="services.html" target="_main">Services</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+      </div>
+  </nav>
+  </header>
+  <!--header ends--> 
+    <main class="main-content">
+        <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?fm=jpg&q=60&w=3000" alt="Real Estate" class="intro-image" data-aos="fade-down" data-aos-duration="1000"> 
+<!--intro starts-->
+<section class="impact">
+    <div class="data" data-aos="zoom-in">
+        <h1>Creating a positive impact</h1>
+        <p>
+            Jd Realtors is committed to using our capabilities to create a positive impact on the environment and on society. As we grow, so does the scale of the impact we can make.
+        </p>
+        <p>
+            Through <span class="foundation-name">JD</span>, we implement transformative projects in Education, Women's Empowerment, and Sustainable Urbanization to create a positive impact on the environment and society. We are recognized in global sustainability indices and rankings for the work we do to address the environmental impact of the built environment.
+        </p>
+    </div>
+</section> 
+<!--intro ends-->
+<!--blogs starts--> 
+<section class="container">
+    <h1 class="blogs-heading" data-aos="zoom-in">Blogs</h1>
+    
+    <div class="blog-grid">
+        <!-- Blog Card 1 -->
+        <article class="blog-card">
+            <img src="https://cdn.confident-group.com/wp-content/uploads/2025/01/03143706/Property-Insurance-thumb.jpg" alt="Wooden house icon on green foliage" class="blog-image" data-aos="fade-down">
+            <div class="blog-content" data-aos="zoom-in">
+                <h2 class="blog-title">What is Property Insurance? Understanding Types, Benefits, and Coverage Options</h2>
+
+                <a href="https://www.confident-group.com/blog/property-insurance-types-benefits-coverage-and-expceptions/" target="_main" class="read-more">Read More</a>
+            </div>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="blog-card">
+            <img src="https://cdn.confident-group.com/wp-content/uploads/2024/12/27102900/types-of-real-estate-thumb.jpg" alt="Modern interior with hanging plants" class="blog-image" data-aos="fade-down">
+            <div class="blog-content" data-aos="zoom-in">
+                <h2 class="blog-title">Types of Real Estate and Properties Explained</h2>
+                
+                <a href="https://www.confident-group.com/blog/types-of-real-estate-and-properties/" class="read-more">Read More</a>
+            </div>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="blog-card">
+            <img src="https://cdn.confident-group.com/wp-content/uploads/2024/12/11144313/thumbnail.jpg" alt="Green building with cascading vegetation" class="blog-image" data-aos="fade-down">
+            <div class="blog-content" data-aos="zoom-in">
+                <h2 class="blog-title">Condo vs. Apartment: What’s the Difference?</h2>
+                <a href="https://www.confident-group.com/blog/condo-vs-apartment-major-differences-pros-and-cons/" target="_main" class="read-more">Read More</a>
+            </div>
+        </article>
+    </div>
+
+    <a href="https://www.confident-group.com/blog/condo-vs-apartment-major-differences-pros-and-cons/" target="_main" class="explore-more">Explore More</a> 
+</section> 
+<!--blogs ends--> 
+    </main> 
+  <!--footer starts-->
+  <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="copyright">© 2025 JD INTERNATIONALS. ALL RIGHTS RESERVED.</div>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/jd_realtors?igsh=MWhlc2ZzemlsaXh1bA==" aria-label="Instagram" target="_main"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <div class="nav-links1">
+                <a href="#">PRIVACY POLICY</a>
+                <span>|</span>
+                <a href="#">SITEMAP</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <a href="#" class="action-button">
+                <i class="fas fa-file-lines"></i>
+                ENQUIRY
+            </a>
+            <a href="#" class="action-button">
+                <i class="fas fa-phone"></i>
+                CALL
+            </a>
+            <a href="#" class="action-button">
+  
+                <i class="fab fa-whatsapp"></i>
+                WHATSAPP
+            </a>
+            <a href="#" class="action-button">
+                <i class="fa-solid fa-map-marker-alt"></i>
+                Locate Us
+            </a>
+        </div>
+    </div>
+  </footer>
+  <!--footer ends-->
+</body> 
+<script>
+    const menuToggle = document.getElementById('menuToggle');
+const navMenu = document.getElementById('navMenu');
+
+menuToggle.addEventListener('click', () => {
+  navMenu.classList.toggle('active');
+  menuToggle.classList.toggle('active');
+});
+</script>  
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+<script src="https://kit.fontawesome.com/2a425e8ad1.js" crossorigin="anonymous"></script>
+</html>

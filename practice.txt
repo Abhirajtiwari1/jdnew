@@ -1,0 +1,202 @@
+/* Responsive styles */
+@media (max-width: 768px) {
+   
+    .container1 {
+        padding: 0.5rem;
+    }
+
+    h1 {
+        margin: 2rem 0;
+    }
+
+    .card-container {
+        gap: 1rem;
+        padding: 0.5rem;
+    }
+    
+
+    
+
+    .discount {
+        font-size: 1.2rem;
+    }
+
+    
+
+   
+
+    
+
+    .feature-image {
+        margin: 2rem 0;
+    }
+
+    .image-overlay h3 {
+        font-size: 1.5rem;
+    } 
+    footer {
+        padding: 20px 5px; /* Reduce padding on smaller screens */
+      }
+    
+      .footer-container {
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center align content */
+      }
+    
+      .footer-left,
+      .footer-right {
+        max-width: 100%; /* Allow full width */
+        text-align: center; /* Center align text */
+        margin-bottom: 20px; /* Add space between sections */
+      }
+    
+      .footer-left .logo {
+        width: 150px; /* Adjust logo size */
+        height: auto; /* Maintain aspect ratio */
+      }
+    
+      .footer-left h2 {
+        font-size: 20px; /* Reduce font size */
+      }
+    
+      .footer-left p,
+      .footer-right h3,
+      .footer-right a {
+        font-size: 14px; /* Adjust font sizes */
+      }
+    
+      .footer-right {
+        align-items: center; /* Center align items */
+      }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+   
+    
+
+   
+
+   
+
+    .feature-image {
+        order: -1;
+    }
+
+    .blog-post {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .blog-post:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .blog-image {
+        flex: 1;
+        max-width: 50%;
+    }
+
+    .blog-content {
+        flex: 1;
+        padding: 0 20px;
+    }
+}
+
+@media (min-width: 1025px) {
+    
+
+   
+
+    .features-container {
+        flex-wrap: nowrap;
+    }
+
+    .feature-image {
+        flex: 0 0 40%;
+        order: 0;
+    }
+
+    .blog-post {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .blog-post:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .blog-image {
+        flex: 1;
+        max-width: 50%;
+    }
+
+    .blog-content {
+        flex: 1;
+        padding: 0 20px;
+    }
+}
+@media (max-width: 480px) { 
+    .card {
+        aspect-ratio: 3/4;
+    }
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        flex-direction: column;
+        padding: 1rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        padding: 0.5rem 0;
+    }
+
+    .logo img {
+        height: 60px;
+    }
+
+    .intro {
+        height: calc(100vh - 84px);
+    }
+
+    .intro-content {
+        padding: 1rem;
+    }
+
+    .intro-content h1 {
+        font-size: 1.8rem;
+    } 
+    .why-choose-us {
+        padding: 1rem;
+    }
+
+    .features-row {
+        gap: 1rem;
+    }
+          
+    .footer-left h2 {
+font-size: 18px; /* Further reduce font size */
+}
+
+.footer-left p,
+.footer-right h3,
+.footer-right a {
+font-size: 12px; /* Further adjust font sizes */
+} 
+
+}
+Can you conver the fixed sized variable px into rem or vh where req

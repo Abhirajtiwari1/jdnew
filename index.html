@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>JD Group of Companies</title>
+    <style>
+        /* Reset and base styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+#main {
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+}
+
+/* Card styles */
+.card {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    min-height: 50vh;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay styles */
+.overlay {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    z-index: 2;
+    text-align: left;
+    width: auto;
+    max-width: calc(100% - 2rem);
+}
+
+.overlay .title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 0.5rem;
+}
+
+.overlay .arrow-btn {
+    display: inline-block;
+    position: relative;
+    font-size: 0;
+    font-weight: bold;
+    background-color: transparent;
+    color: white;
+    border: 3.2px solid white;
+    border-radius: 50%;
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.overlay .arrow-btn::before {
+  content: "➜"; /* Using a heavier arrow character */
+  position: absolute;
+  font-size: 1.2rem;
+  font-weight: 900;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  line-height: 1;
+}
+
+
+
+
+
+
+.overlay .arrow-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.overlay .subtitle {
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 0.5rem;
+}
+
+/* Center text styles */
+.center-text {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+    width: 90%;
+}
+
+.center-text h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    color: white;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+    margin-top: 0;
+    letter-spacing: -0.05em;
+}
+
+.center-text p {
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 0.3rem;
+}
+
+/* Divider styles */
+.divider {
+    height: 0.1rem;
+    width: 100%;
+    background: white;
+    opacity: 0.5;
+    position: relative;
+    z-index: 1;
+}
+
+/* Tablet breakpoint */
+@media screen and (min-width: 768px) {
+    #main {
+        flex-direction: row;
+    }
+
+    .card {
+        min-height: 100vh;
+    }
+
+    .overlay {
+        left: 60%;
+        bottom: 2rem;
+    }
+
+    .overlay .title {
+        font-size: 1.5rem;
+    }
+
+    .overlay .arrow-btn {
+        width: 2.5rem;
+        height: 2.5rem;
+        line-height: 2.3rem;
+        font-size: 1.5rem;
+    }
+
+    .center-text h1 {
+        font-size: 4rem;
+    }
+
+    .center-text p {
+        font-size: 1.5rem;
+    }
+
+    .divider {
+        width: 0.1rem;
+        height: 100%;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* Desktop breakpoint */
+@media screen and (min-width: 1024px) {
+    .center-text h1 {
+        font-size: 6rem;
+    }
+
+    .center-text p {
+        font-size: 2rem;
+    }
+
+    .overlay {
+        padding: 1rem 1.5rem;
+    }
+}
+    </style>
+</head>
+<body>
+    <section id="main">
+        <div class="card">
+            <img src="spices.png" alt="Spices" data-aos="fade-right">
+            <div class="overlay" data-aos="fade-up">
+                <span class="title">JD International</span>
+                <a href="spice.html" target="_main">
+                    <button class="arrow-btn"></button>
+                </a>
+                
+                <span class="subtitle">Speciality Spices</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="realtors.png" alt="Real Estate" data-aos="fade-left">
+            <div class="overlay">
+                <span class="title">JD Realtors</span> 
+                <a href="realtors.html" target="_main">
+                <button class="arrow-btn"></button><br> 
+                </a>
+                <span class="subtitle">Real Estate Solutions</span>
+            </div>
+        </div>
+        <div class="center-text">
+            <p data-aos="zoom-in" data-aos="1100">WELCOME TO</p>
+            <h1 data-aos="zoom-in" data-aos="1100">JD Group of Companies</h1>
+        </div>
+        <div class="divider"></div>
+    </section>
+</body> 
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+</html>

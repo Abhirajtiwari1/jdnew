@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to JD Internationals</title> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"> 
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head> 
+<style>
+    /* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    overflow-x: hidden;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6; 
+  
+}
+
+/* Header */
+.navbar {
+
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: relative;
+}
+
+.logo {
+padding: 0;
+}
+
+.logo img {
+height: 6.25rem; /* 100px */
+width: auto;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 10rem;
+margin-right: 3rem;
+}
+
+
+.nav-links a {
+color: white;
+text-decoration: none;
+font-size: 1.30rem;
+transition: color 0.3s ease; 
+color: black;
+}
+
+.nav-links a:hover {
+color: #14A0D2; 
+text-decoration: underline;
+}
+
+.hamburger {
+display: none;
+flex-direction: column;
+gap: 6px;
+cursor: pointer;
+}
+
+.hamburger span {
+width: 30px;
+height: 3px;
+background-color: white;
+transition: all 0.3s ease;
+}
+
+
+
+
+
+/* header ends*/
+
+/* Main content */
+.main-content{
+    background-color: rgba(233, 255, 255, 0.9);
+}
+.intro-image {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* Story Section */
+#our-story {
+    display: flex;
+    align-items: center;
+    padding: 4rem;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.image {
+    flex: 1;
+    height: 500px;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.content {
+    flex: 1;
+}
+h1 {
+    color: #14A0D2;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+p {
+    color: #4a4a4a;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+/* Lifestyle section */
+.lifestyle-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+.section-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 4rem;
+}
+.content-row {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    margin-bottom: 4rem;
+    min-height: 400px;
+}
+.content-row.reverse {
+    flex-direction: row-reverse;
+}
+.image-container {
+    flex: 1;
+    height: 100%;
+}
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.text-container {
+    flex: 1;
+    padding: 2rem;
+}
+.text-container p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+    margin: 0;
+}
+
+/* Key facts */
+.key-facts {
+    text-align: center;
+    padding: 4rem 2rem;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.key-facts.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.key-facts__header {
+    margin-bottom: 3rem;
+}
+.key-facts__title {
+    color: #14A0d2;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+.key-facts__subtitle {
+    font-size: 2rem;
+    font-weight: normal;
+    color: #14A0d2;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.key-facts__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.key-facts__left {
+    flex: 1;
+    text-align: left; 
+    margin-left: 4rem;
+}
+.key-facts__right {
+    flex: 1;
+    text-align: left;
+    padding-left: 2rem;
+    border-left: 1px solid #ddd;
+}
+.stat {
+    margin-bottom: 2rem;
+}
+.stat__number {
+    font-size: 2.5rem;
+    color: #14A0d2;
+    margin-bottom: 0.5rem;
+}
+.stat__label {
+    color: #14A0d2;
+    font-size: 1rem;
+}
+.presence {
+    margin-bottom: 2rem;
+}
+.presence__title {
+    color: #14A0d2;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+.presence__cities {
+    color: #14A0d2;
+    line-height: 1.6;
+}
+.footnote {
+    font-size: 0.8rem;
+    color: #666;
+    text-align: right;
+}
+
+/* Leadership section */
+.leadership-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+.leadership-section__subtitle {
+    color: #14a0d2;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+.leadership-section__title {
+    font-family: "Times New Roman", serif;
+    font-size: 2.5rem;
+    color: #14a0d2;
+    margin-bottom: 3rem;
+    font-weight: normal;
+}
+.leadership-cards {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.leadership-card {
+    padding: 3rem 2rem;
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+}
+.leadership-card__title {
+    font-family: "Times New Roman", serif;
+    font-size: 1.8rem;
+    color: #14a0d2;
+    margin-bottom: 1.5rem;
+    font-weight: normal;
+}
+.leadership-card__description {
+    color: #14a0d2;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+.leadership-card__button {
+    display: inline-block;
+    padding: 0.8rem 2.5rem;
+    border: 1px solid black;
+    color: #14a0d2;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+.leadership-card__button:hover {
+    background-color: #14a0d2;
+    color: white;
+}
+
+/* Footer begins*/
+.footer {
+  background-color: #08485E;
+  padding: 2rem 0;
+  width: 100%;
+}
+.footer-container {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 2rem;
+}
+.copyright {
+  font-size: 0.875rem;
+  color: white;
+}
+.social-icons a {
+  color: white;
+  font-size: 1.875rem;
+  margin-right: 1.25rem;
+  text-decoration: none;
+}
+.social-icons a:hover {
+  color: #14a0d2; 
+}
+.nav-links1 a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  margin-left: 1.25rem;
+}
+.nav-links1 a:hover {
+  color: #14a0d2; 
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  
+}
+.action-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 0.875rem;
+  flex: 1 1 6.25rem;
+}
+.action-button i {
+  font-size: 1.5rem;
+  margin-bottom: 0.3125rem;
+}
+.action-button:hover {
+  color: #14a0d2; 
+} 
+
+/*Footer Ends */
+/* Responsive styles */
+@media screen and (max-width: 1024px) {
+    
+    #our-story {
+        padding: 3rem 2rem;
+        gap: 3rem;
+    }
+    .image {
+        height: 400px;
+    }
+    .content-row {
+        gap: 3rem;
+    }
+    .leadership-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+   
+    .nav-links {
+        display: none;
+    }
+ 
+    .content-row {
+        flex-direction: column;
+        gap: 2rem;
+        min-height: auto;
+    }
+    .content-row.reverse {
+        flex-direction: column;
+    }
+    .image-container {
+        width: 100%;
+        height: 300px;
+    }
+    .text-container {
+        padding: 1rem 0;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    .section-subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    .key-facts__content {
+        flex-direction: column;
+    }
+    .key-facts__right {
+        border-left: none;
+        padding-left: 0;
+        padding-top: 2rem;
+        border-top: 1px solid #ddd;
+    }
+    .leadership-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .leadership-card {
+        width: 100%;
+    }
+    .social-icons, .nav-links1 {
+    margin-top: 0.5rem;
+}
+
+.nav-links1 a {
+    margin: 0 0.5rem;
+} 
+
+.footer-top, .footer-bottom {
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+   
+  
+}
+
+@media screen and (max-width: 480px) {
+    
+    .intro-image {
+        height: 50vh;
+    }
+    
+    #our-story {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+    .image {
+        height: 250px;
+        margin-bottom: 2rem;
+    }
+    .content {
+        text-align: center;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+    p {
+        font-size: 0.9rem;
+    }
+    .key-facts__left {
+        margin-left: 0;
+    }
+    .key-facts__subtitle {
+        font-size: 1.5rem;
+    }
+    .stat__number {
+        font-size: 2rem;
+    }
+    .stat__label,
+    .presence__title,
+    .presence__cities {
+        font-size: 0.9rem;
+    }
+    .leadership-section__title {
+        font-size: 2rem;
+    }
+    .leadership-card__title {
+        font-size: 1.5rem;
+    }
+    .leadership-card__description {
+        font-size: 0.9rem;
+    }
+    .leadership-card__button {
+        padding: 0.6rem 2rem;
+        font-size: 0.8rem;
+    } 
+    .social icons a{
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+  }
+  .action-button i {
+    font-size: 1.125rem;
+} 
+.social-icons, .nav-links1 {
+  margin-top: 0.5rem;
+}
+
+.nav-links1 a {
+  margin: 0 0.5rem;
+} 
+.footer-top, .footer-bottom {
+  gap: 0.5rem;
+}
+
+}
+
+
+</style>
+<body> 
+    <!--header starts-->
+    <header>
+        <nav class="navbar" >
+          <div class="logo">
+              <img src="newLogo.png" alt="Logo">
+          </div>
+          <ul class="nav-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="know.html">About</a></li>
+              <li><a href="services.html" target="_main">Services</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+          </ul>
+          <div class="hamburger">
+              <span></span>
+              <span></span>
+              <span></span>
+          </div>
+      </nav>
+      </header>
+      <!--header begins--> 
+      <!--main content-->
+   <main class="main-content">
+    <img src="https://plus.unsplash.com/premium_photo-1667277249442-e2aa3da08e4f?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y29tbWVyY2lhbCUyMHJlYWwlMjBlc3RhdGV8ZW58MHx8MHx8fDA%3D" alt="Real Estate" class="intro-image" data-aos="fade-down" data-aos-duration="1100"> 
+    <section id="our-story">
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Modern building exterior" data-aos="fade-right" data-aos-duration="1000">
+        </div> 
+        <div class="content" data-aos="zoom-in">
+            <h1>About JD Internationals</h1>
+            <p>JD Internationals is a premier real estate firm dedicated to transforming property transactions into exceptional experiences. With a profound understanding of the real estate market, JD Relators specializes in residential, commercial, and industrial properties, offering tailored solutions to meet the diverse needs of clients.</p> 
+            
+        </div>
+    </section> 
+    <h1 style="text-align: center;" data-aos="zoom-in">OUR STORY</h1>   
+ <!--alternating card layout--> 
+ <section id="lifestyle" class="lifestyle-section">
+  <!-- First Row: Image Left, Text Right -->
+    <div class="content-row">
+      <div class="image-container">
+        <img src="https://plus.unsplash.com/premium_photo-1713829603075-100971ad39f8?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cmVzaWRlbnRpYWwlMjByZWFsJTIwZXN0YXRlfGVufDB8fDB8fHww" alt="Luxury living space" data-aos="fade-right" data-aos-duration="1000">
+      </div>
+      <div class="text-container">
+        <p data-aos="zoom-in">At JD, our legacy of excellence is forged by the pioneering spirit of our esteemed team, the partnerships we cultivate with world-class collaborators, and the dynamic processes that consistently propel us beyond conventional boundaries..</p>
+      </div>
+    </div>
+  
+    <!-- Second Row: Text Left, Image Right -->
+    <div class="content-row reverse">
+      <div class="image-container">
+        <img src="https://ijpiel.com/wp-content/uploads/2022/01/parth-savani-pjVsIlrdiCo-unsplash-1080x675.jpg" alt="Luxury living space" data-aos="fade-left">
+      </div>
+      <div class="text-container">
+        <p data-aos="zoom-in">We hold an unwavering belief that quality is not just a destination, but an ongoing voyage. Each residence we create is meticulously crafted with the same attention to detail as if it were our very own. At JD, we nurture a culture of quality, employing innovative technologies and hand-selecting only the most exquisite materials. </p>
+      </div>
+    </div>
+  
+    <!-- Third Row: Image Left, Text Right -->
+    <div class="content-row">
+      <div class="image-container">
+        <img src="https://praxisinfosolutions.com/blog/wp-content/uploads/2022/01/600x384-3.png" alt="Luxury living space" data-aos="fade-right">
+      </div>
+      <div class="text-container">
+        <p data-aos="zoom-in">Our commitment extends beyond the realm of luxury living. We are dedicated to leaving a lasting, positive impact on the environment and society at large. Through innovative design and sustainable practices, we are minimising our carbon footprint and creating residences that stand resilient in the face of future challenges posed by climate change.</p>
+      </div>
+    </div>
+  </section> 
+  <!--alternating card layout ends-->
+ <!--key-facts-->
+ <section class="key-facts">
+    <header class="key-facts__header">
+        <div class="key-facts__title">KEY FACTS</div>
+        <h1 class="key-facts__subtitle">Delivering excellence with continued growth</h1>
+    </header>
+
+    <div class="key-facts__content">
+        <div class="key-facts__left">
+            <div class="stat">
+                <div class="stat__number" data-target="65000">0</div>
+                <div class="stat__label">Homes delivered^</div>
+            </div>
+
+            <div class="presence">
+                <div class="presence__title">PRESENCE IN</div>
+                <div class="presence__cities">
+                    Ahmedabad<br>
+                    Gujarat
+                </div>
+            </div>
+        </div>
+
+        <div class="key-facts__right">
+            <div class="stat">
+                <div class="stat__number" data-target="44">0</div>
+                <div class="stat__label">Year legacy of shaping real estate</div>
+            </div>
+
+            <div class="stat">
+                <div class="stat__number" data-target="40">0</div>
+                <div class="stat__label">operating projects*</div>
+            </div>
+
+            <div class="stat">
+                <div class="stat__number" data-target="100">0</div>
+                <div class="stat__label">mn. Sq. ft. area delivered</div>
+            </div>
+        </div>
+    </div>
+</section> 
+<!--board of directors-->
+<section id="boardofdirector" class="leadership-section">
+    <div class="leadership-section__subtitle">WHO WE ARE</div>
+    <h2 class="leadership-section__title" style="color: #14a0d2;">Guided by visionary leadership</h2>
+    
+    <div class="leadership-cards">
+        <div class="leadership-card">
+            <h3 class="leadership-card__title">Board of Directors</h3>
+            <p class="leadership-card__description">
+                Experienced industry leaders ensure we are growing our positive impact as we grow our business.
+            </p>
+            <a href="#" class="leadership-card__button">View</a>
+        </div>
+
+        <div class="leadership-card">
+            <h3 class="leadership-card__title">Leadership Team</h3>
+            <p class="leadership-card__description">
+                A motivated and passionate team with an unwavering commitment to excellence.
+            </p>
+            <a href="#" class="leadership-card__button">View</a>
+        </div>
+    </div>
+</section>
+<!--board of directors end-->
+</main>   
+<!--footer starts-->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="copyright">© 2025 JD INTERNATIONALS. ALL RIGHTS RESERVED.</div>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/jd_realtors?igsh=MWhlc2ZzemlsaXh1bA==" aria-label="Instagram" target="_main"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <div class="nav-links1">
+                <a href="#">PRIVACY POLICY</a>
+                <span>|</span>
+                <a href="#">SITEMAP</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <a href="#" class="action-button">
+                <i class="fas fa-file-lines"></i>
+                ENQUIRY
+            </a>
+            <a href="#" class="action-button">
+                <i class="fas fa-phone"></i>
+                CALL
+            </a>
+            <a href="#" class="action-button">
+  
+                <i class="fab fa-whatsapp"></i>
+                WHATSAPP
+            </a>
+            <a href="#" class="action-button">
+                <i class="fa-solid fa-map-marker-alt"></i>
+                Locate Us
+            </a>
+        </div>
+    </div>
+  </footer>
+<!--footer ends-->
+</body> 
+  
+<script>
+     // Intersection Observer to detect when section is in view
+     const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    startCounting();
+                    observer.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, {
+            threshold: 0.2 // Trigger when 20% of the section is visible
+        });
+
+        // Observe the key-facts section
+        observer.observe(document.querySelector('.key-facts'));
+
+        function startCounting() {
+            const numberElements = document.querySelectorAll('.stat__number');
+            
+            numberElements.forEach(element => {
+                const target = parseInt(element.dataset.target);
+                const duration = 2000; // Animation duration in milliseconds
+                const steps = 60; // Number of steps in the animation
+                const stepDuration = duration / steps;
+                let current = 0;
+                
+                // Calculate increment per step based on the target value
+                const increment = target / steps;
+                
+                // Start the counter
+                const timer = setInterval(() => {
+                    current += increment;
+                    
+                    // Round to whole number and add plus sign for 65000
+                    if (target === 65000) {
+                        element.textContent = Math.round(current).toLocaleString() + '+';
+                    } else {
+                        element.textContent = Math.round(current);
+                    }
+                    
+                    // Stop when target is reached
+                    if (current >= target) {
+                        element.textContent = target === 65000 ? '65,000+' : target;
+                        clearInterval(timer);
+                    }
+                }, stepDuration);
+            });
+        }
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script> 
+<script src="https://kit.fontawesome.com/2a425e8ad1.js" crossorigin="anonymous"></script>
+</html>

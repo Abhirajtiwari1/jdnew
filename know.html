@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome To Jd Internationals</title> 
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head> 
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+  overflow-x: hidden;
+}
+.main-content{
+  background-color: rgba(222, 246, 248, 0.92);
+}
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+/* Header and Navigation */
+header {
+  
+  padding: 0.1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; 
+  z-index: 2;
+}
+
+.logo {
+  width: 88px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 5rem; 
+  font-size: 1.2rem;
+}
+
+nav ul li {
+  margin-right: 4.5rem; /* Increase the margin-right for all li items */
+}
+
+nav a {
+  color: black;
+  text-decoration: none; 
+
+
+} 
+nav a:hover{
+  color: #14a0d2; 
+  text-decoration: underline;
+}
+/*header and navigation ends*/
+.intro-image {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+} 
+/*lifestyle-section begins*/
+.lifestyle-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 4rem;
+}
+
+.content-row {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  margin-bottom: 4rem;
+  min-height: 400px;
+}
+
+.content-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.image-container {
+  flex: 1;
+  height: 100%;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.text-container {
+  flex: 1;
+  padding: 2rem;
+}
+
+.text-container p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin: 0;
+}  
+/*ends*/
+.iconic-properties {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.project {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  height: 400px;
+  border: 2px solid black;
+  overflow: hidden;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.02);
+}
+
+.project img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}   
+/*banner starts*/
+.lastBanner{
+
+width: 100%; /* Take full width of the parent container */
+max-width: 100%; /* Ensure it does not exceed the parent's width */
+height: auto; /* Maintain aspect ratio */
+max-height: 600px; /* Restrict max height */
+object-fit: cover;
+margin: 0 auto 40px; /* Center align on small screens */
+border-radius: 8px;
+}
+/*banner ends*/
+/*footer begins*/
+.footer {
+  background-color: #08485E;
+  padding: 2rem 0;
+  width: 100%;
+}
+.footer-container {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 2rem;
+}
+.copyright {
+  font-size: 0.875rem;
+  color: white;
+}
+.social-icons a {
+  color: white;
+  font-size: 1.875rem;
+  margin-right: 1.25rem;
+  text-decoration: none;
+}
+.social-icons a:hover {
+  color: #14a0d2; 
+}
+.nav-links1 a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  margin-left: 1.25rem;
+}
+.nav-links1 a:hover {
+  color: #14a0d2; 
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  
+}
+.action-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 0.875rem;
+  flex: 1 1 6.25rem;
+}
+.action-button i {
+  font-size: 1.5rem;
+  margin-bottom: 0.3125rem;
+}
+.action-button:hover {
+  color: #14a0d2; 
+} 
+
+
+
+
+
+
+
+
+/*footer ends*/
+@media  screen and (max-width:1024px) {
+    .project{
+        min-width: 280px;
+        height: 350px;
+    }
+    .lastBanner {
+    max-height: 500px; /* Reduce height for tablets */
+    margin: 0 auto 30px; /* Adjust margins */
+  }
+}
+@media screen and (max-width: 768px) {
+ nav ul{
+  display: none;
+ }
+
+  
+  .content-row {
+    flex-direction: column;
+    gap: 2rem;
+    min-height: auto;
+  }
+
+  .content-row.reverse {
+    flex-direction: column;
+  }
+
+  .image-container {
+    width: 100%;
+    height: 300px;
+  }
+
+  .text-container {
+    padding: 1rem 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+     .project{
+        min-width: 100%;
+        height: 300px;
+     }  
+     .lastBanner {
+    max-height: 400px; /* Further reduce height */
+    margin: 0 auto 20px;
+  }
+  .social-icons, .nav-links1 {
+    margin-top: 0.5rem;
+}
+
+.nav-links1 a {
+    margin: 0 0.5rem;
+} 
+
+.footer-top, .footer-bottom {
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+ 
+
+ 
+  
+}  
+@media screen  and (max-width:480px){
+   
+  .project{
+    height: 250px;
+  }  
+  .lastBanner {
+    max-height: 300px;
+    margin: 0 auto 10px;
+  }
+  .social icons a{
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+  }
+  .action-button i {
+    font-size: 1.125rem;
+} 
+.social-icons, .nav-links1 {
+  margin-top: 0.5rem;
+}
+
+.nav-links1 a {
+  margin: 0 0.5rem;
+} 
+.footer-top, .footer-bottom {
+  gap: 0.5rem;
+}
+
+ 
+}
+</style>
+<body>
+    <!-- Header starts -->
+    <header>
+      <img src="newLogo.png" alt="Spices by Ceylon" class="logo">
+      <nav>
+          <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="know.html">About</a></li>
+              <li><a href="services.html" target="_main">Services</a></li>
+              <li><a href="#">Contact Us</a></li>
+          </ul>
+      </nav>
+  </header>
+
+    <!-- Header ends -->  
+     <main class="main-content">
+        <img src="https://prescon.in/blog/wp-content/uploads/2023/09/c-dustin-91AQt9p4Mo8-unsplash-scaled.jpg" alt="Real Estate" class="intro-image" data-aos="fade-down" data-aos-duration="1400">  
+        <!--lifestyle-section begins-->
+        <section id="lifestyle" class="lifestyle-section">
+            <h1 class="section-title" style="color: #14A0D2;" data-aos="zoom-in">Shaping the lifestyle.</h1>
+            <p class="section-subtitle" data-aos="zoom-in">We Aim At Nurturing Environments That Enrich The Lives Of Our Residents.</p>
+          
+            <!-- First Row: Image Left, Text Right -->
+            <div class="content-row">
+              <div class="image-container">
+                <img src="https://plus.unsplash.com/premium_photo-1713829603075-100971ad39f8?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cmVzaWRlbnRpYWwlMjByZWFsJTIwZXN0YXRlfGVufDB8fDB8fHww" alt="Luxury living space" data-aos="fade-right" data-aos-duration="1000">
+              </div>
+              <div class="text-container">
+                <p data-aos="zoom-in">With The Help Of Thoughtful And Purposeful Design In Living Spaces JD Aims At Enhancing Both: Environment And Holistic User Experience.</p>
+              </div>
+            </div>
+          
+            <!-- Second Row: Text Left, Image Right -->
+            <div class="content-row reverse">
+              <div class="image-container">
+                <img src="https://ijpiel.com/wp-content/uploads/2022/01/parth-savani-pjVsIlrdiCo-unsplash-1080x675.jpg" alt="Luxury living space" data-aos="fade-left">
+              </div>
+              <div class="text-container">
+                <p data-aos="zoom-in">Lodha recognises the profound impact of design and service on wellbeing. Thoughtful and purposeful design in living spaces can significantly enhance both; the environment and holistic user experience.</p>
+              </div>
+            </div>
+          
+            <!-- Third Row: Image Left, Text Right -->
+            <div class="content-row">
+              <div class="image-container">
+                <img src="https://praxisinfosolutions.com/blog/wp-content/uploads/2022/01/600x384-3.png" alt="Luxury living space" data-aos="fade-right">
+              </div>
+              <div class="text-container">
+                <p data-aos="zoom-in">Creating spaces that inspire and nurture, our designs blend functionality with aesthetics to deliver an unparalleled living experience.</p>
+              </div>
+            </div>
+          </section> 
+          <!--lifestyle-section ends--> 
+          <!--banner section starts-->
+          <section id="banner">
+            <img src="lastBanner.jpg" alt="banner" class="lastBanner" data-aos="zoom-in" data-aos-duration="1000">
+            </section>
+                
+        
+          <!--banner section ends-->
+     </main> 
+      <!--footer begins--> 
+      <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="copyright">© 2025 JD INTERNATIONALS. ALL RIGHTS RESERVED.</div>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/jdinternational.india?igsh=MTNzczBtNWp1NWQybA==" aria-label="Instagram" target="_main"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+                <div class="nav-links1">
+                    <a href="#">PRIVACY POLICY</a>
+                    <span>|</span>
+                    <a href="#">SITEMAP</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <a href="#" class="action-button">
+                    <i class="fas fa-file-lines"></i>
+                    ENQUIRY
+                </a>
+                <a href="#" class="action-button">
+                    <i class="fas fa-phone"></i>
+                    CALL
+                </a>
+                <a href="#" class="action-button">
+      
+                    <i class="fab fa-whatsapp"></i>
+                    WHATSAPP
+                </a>
+                <a href="#" class="action-button">
+                    <i class="fa-solid fa-map-marker-alt"></i>
+                    Locate Us
+                </a>
+            </div>
+        </div>
+      </footer>
+      <!--footer ends-->
+
+</body> 
+  
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script> 
+<script src="https://kit.fontawesome.com/2a425e8ad1.js" crossorigin="anonymous"></script>
+</html>
